@@ -1,0 +1,14 @@
+{
+  "name": "create-identity-load-test",
+  "method": "POST",
+  "url": "https://api.identity.truorastaging.com/v1/processes/",
+  "headers": {
+    "Content-Type": "application/x-www-form-urlencoded"
+  },
+  "body": "country=CO&document_type=national-id",
+  "timeout_seconds": 10,
+  "thresholds": {
+    "min_success_rate": 0.99,
+    "max_p95_latency_ms": 1000
+  }
+}
